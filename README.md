@@ -22,7 +22,7 @@ Supported gestures:
 ## Installation
 
 ```bash
-git clone https://github.com/username/hand-gesture-recognition.git
+git clone https://github.com/MikeMat22/hand-gesture-recognition.git
 cd hand-gesture-recognition
 pip install -r requirements.txt
 ```
