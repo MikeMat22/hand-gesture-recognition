@@ -2,6 +2,8 @@
 
 Real-time hand gesture recognition using webcam. Counts fingers and detects basic gestures.
 
+![Demo](demo.gif)
+
 ## What it does
 
 - Counts fingers (0-5)
